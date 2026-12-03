@@ -1,10 +1,17 @@
 # Workday MCP with Workato and Claude
 
-Ask Claude questions like *"Who is my manager?"* or *"Get worker details for 21001"* and get live answers from Workday, limited to what the signed-in user is allowed to see in Workday.
+**Natural-language access to live Workday data through Claude, built on a secure MCP integration layer in Workato.**
 
-This project connects a Workday tenant to Claude through a Workato-hosted MCP (Model Context Protocol) server. Workday REST calls are wrapped as Workato **skills**, published as MCP tools, and called by Claude from a chat.
+This project exposes Workday HCM data as Model Context Protocol (MCP) tools. Employees and managers can ask Claude questions like *"Who is my manager?"* or *"Get worker details for 21001"* and get answers from Workday in real time.
 
-> **Built for learning.** This is a hands-on learning project, built in a personal Workday Developer tenant and a free Workato account with demo data only. It is not production-ready and has no affiliation with Workday, Workato or Anthropic.
+Each request runs as the signed-in user, using their own Workday OAuth token and security. Claude can only return data that user is already allowed to see in Workday.
+
+**Highlights**
+- **Per-user authorization:** Workato Identity controls who can reach the MCP server, and end-user OAuth connections apply each caller's own Workday permissions.
+- **Custom AI tools:** Workday REST calls (Staffing v7) wrapped as Workato skills, with trimmed output schemas, IF/ELSE handling and structured error responses.
+- **AI-friendly tool design:** read-only tool settings, clear tool descriptions and readable failure messages, so Claude picks the right tool and explains errors accurately.
+
+> Built and tested in a Workday developer tenant with sample data. Credentials and tenant details are not included in this repo.
 
 ---
 
