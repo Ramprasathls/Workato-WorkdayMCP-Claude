@@ -138,12 +138,12 @@ Calls *Get worker by ID* with `me` inside a Monitor block. It retries up to 3 ti
 
 ---
 
-## What I learned
+## Key design decisions
 
-- How MCP turns an integration recipe into a tool an AI model can discover and call.
-- Why per-user authorization (end-user connections) matters more than server access alone.
-- How to design AI-facing tool output: trimmed schemas, readable errors and precise descriptions.
-- How Workday's REST APIs differ by version (Staffing v7 against the default worker template), and how tenanted URLs work in custom actions.
+- **MCP as the integration surface:** Workday logic is built once as Workato skills, so any MCP client (Claude, ChatGPT and others) can reuse it without changes.
+- **Per-user authorization, not just server access:** end-user connections make every Workday call run with the caller's own token and security.
+- **AI-facing output design:** trimmed schemas, readable error messages and precise tool descriptions, so the model picks the right tool and explains failures.
+- **Richer Workday data:** a custom action on Staffing v7 with a tenanted URL path, instead of the default worker template, to return job profile, worker type and organization.
 
 ---
 
