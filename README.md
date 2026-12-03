@@ -10,7 +10,7 @@ This project connects a Workday tenant to Claude through a Workato-hosted MCP (M
 
 ## Demo
 
-<!-- Drag and drop the demo video (MP4, under 10 MB) here when editing this README on GitHub -->
+https://github.com/user-attachments/assets/eb9126d7-d87f-47d2-8ea0-c07963ce4b29
 
 ---
 
@@ -146,4 +146,4 @@ Workday REST APIs (Staffing v7) · Workato (recipes, skills, Enterprise MCP, Wor
 
 ---
 
-Credits to Sreenivas Raman for the tutorials this project follows: [YouTube link here](PASTE_YOUTUBE_LINK_HERE)
+Credits to Sreenivas Raman for the tutorials this project follows: [YouTube link here](https://www.youtube.com/watch?v=wHO_wQMb45g&pp=0gcJCagIAYcqIYzv)
